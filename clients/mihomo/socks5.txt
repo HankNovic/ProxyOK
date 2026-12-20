@@ -1,0 +1,21 @@
+proxies:
+  - name: "socks5-36.103.198.235-7890"
+    type: socks5
+    server: "36.103.198.235"
+    port: 7890
+  - name: "socks5-82.163.195.174-1080"
+    type: socks5
+    server: "82.163.195.174"
+    port: 1080
+  - name: "socks5-82.41.42.214-1080"
+    type: socks5
+    server: "82.41.42.214"
+    port: 1080
+  - name: "socks5-41.72.199.215-1080"
+    type: socks5
+    server: "41.72.199.215"
+    port: 1080
+  - name: "socks5-41.72.199.213-1080"
+    type: socks5
+    server: "41.72.199.213"
+    port: 1080
