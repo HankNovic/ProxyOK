@@ -1,4 +1,8 @@
 proxies:
+  - name: "socks5-69.87.202.5-20040"
+    type: socks5
+    server: "69.87.202.5"
+    port: 20040
   - name: "socks5-36.103.198.235-7890"
     type: socks5
     server: "36.103.198.235"
