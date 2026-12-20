@@ -1,4 +1,72 @@
 proxies:
+  - name: "socks5-103.82.23.118-6210"
+    type: socks5
+    server: "103.82.23.118"
+    port: 6210
+  - name: "socks5-104.222.247.149-20119"
+    type: socks5
+    server: "104.222.247.149"
+    port: 20119
+  - name: "socks5-69.87.204.55-20075"
+    type: socks5
+    server: "69.87.204.55"
+    port: 20075
+  - name: "socks5-104.222.242.131-20004"
+    type: socks5
+    server: "104.222.242.131"
+    port: 20004
+  - name: "socks5-104.222.242.137-20128"
+    type: socks5
+    server: "104.222.242.137"
+    port: 20128
+  - name: "socks5-185.98.1.57-1080"
+    type: socks5
+    server: "185.98.1.57"
+    port: 1080
+  - name: "socks5-58.19.233.15-1080"
+    type: socks5
+    server: "58.19.233.15"
+    port: 1080
+  - name: "socks5-118.145.156.224-7890"
+    type: socks5
+    server: "118.145.156.224"
+    port: 7890
+  - name: "socks5-114.55.168.172-1080"
+    type: socks5
+    server: "114.55.168.172"
+    port: 1080
+  - name: "socks5-189.90.114.12-1080"
+    type: socks5
+    server: "189.90.114.12"
+    port: 1080
+  - name: "socks5-47.103.30.64-1080"
+    type: socks5
+    server: "47.103.30.64"
+    port: 1080
+  - name: "socks5-104.221.130.90-20047"
+    type: socks5
+    server: "104.221.130.90"
+    port: 20047
+  - name: "socks5-31.77.132.254-10801"
+    type: socks5
+    server: "31.77.132.254"
+    port: 10801
+  - name: "socks5-149.88.72.174-5555"
+    type: socks5
+    server: "149.88.72.174"
+    port: 5555
+  - name: "socks5-61.142.113.42-6666"
+    type: socks5
+    server: "61.142.113.42"
+    port: 6666
+  - name: "socks5-183.80.198.19-1080"
+    type: socks5
+    server: "183.80.198.19"
+    port: 1080
+  - name: "socks5-212.112.115.242-1080"
+    type: socks5
+    server: "212.112.115.242"
+    port: 1080
   - name: "socks5-39.106.170.168-1080"
     type: socks5
     server: "39.106.170.168"
@@ -15,19 +83,3 @@ proxies:
     type: socks5
     server: "36.103.198.235"
     port: 7890
-  - name: "socks5-59.37.168.32-2000"
-    type: socks5
-    server: "59.37.168.32"
-    port: 2000
-  - name: "socks5-114.55.168.172-1080"
-    type: socks5
-    server: "114.55.168.172"
-    port: 1080
-  - name: "socks5-31.77.132.254-10801"
-    type: socks5
-    server: "31.77.132.254"
-    port: 10801
-  - name: "socks5-149.88.72.174-5555"
-    type: socks5
-    server: "149.88.72.174"
-    port: 5555
