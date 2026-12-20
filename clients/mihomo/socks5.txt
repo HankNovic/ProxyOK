@@ -1,9 +1,17 @@
 proxies:
-  - name: "socks5-116.202.176.40-9898"
+  - name: "socks5-103.176.187.228-9090"
     type: socks5
-    server: "116.202.176.40"
-    port: 9898
+    server: "103.176.187.228"
+    port: 9090
+  - name: "socks5-69.87.202.5-20211"
+    type: socks5
+    server: "69.87.202.5"
+    port: 20211
   - name: "socks5-36.103.198.235-7890"
     type: socks5
     server: "36.103.198.235"
     port: 7890
+  - name: "socks5-116.202.176.40-9898"
+    type: socks5
+    server: "116.202.176.40"
+    port: 9898
