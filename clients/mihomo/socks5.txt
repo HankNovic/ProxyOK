@@ -1,12 +1,4 @@
 proxies:
-  - name: "socks5-95.84.154.164-1080"
-    type: socks5
-    server: "95.84.154.164"
-    port: 1080
-  - name: "socks5-144.168.125.131-20183"
-    type: socks5
-    server: "144.168.125.131"
-    port: 20183
   - name: "socks5-114.34.205.21-1080"
     type: socks5
     server: "114.34.205.21"
@@ -15,6 +7,10 @@ proxies:
     type: socks5
     server: "36.103.198.235"
     port: 7890
+  - name: "socks5-115.55.37.124-5080"
+    type: socks5
+    server: "115.55.37.124"
+    port: 5080
   - name: "socks5-118.145.156.224-7890"
     type: socks5
     server: "118.145.156.224"
@@ -23,3 +19,15 @@ proxies:
     type: socks5
     server: "183.106.215.208"
     port: 1080
+  - name: "socks5-45.61.188.134-44499"
+    type: socks5
+    server: "45.61.188.134"
+    port: 44499
+  - name: "socks5-95.84.154.164-1080"
+    type: socks5
+    server: "95.84.154.164"
+    port: 1080
+  - name: "socks5-144.168.125.131-20183"
+    type: socks5
+    server: "144.168.125.131"
+    port: 20183
