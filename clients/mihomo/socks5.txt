@@ -1,4 +1,8 @@
 proxies:
+  - name: "socks5-183.106.215.208-1080"
+    type: socks5
+    server: "183.106.215.208"
+    port: 1080
   - name: "socks5-45.150.33.190-11163"
     type: socks5
     server: "45.150.33.190"
@@ -19,11 +23,3 @@ proxies:
     type: socks5
     server: "36.103.198.235"
     port: 7890
-  - name: "socks5-171.253.93.203-1111"
-    type: socks5
-    server: "171.253.93.203"
-    port: 1111
-  - name: "socks5-183.106.215.208-1080"
-    type: socks5
-    server: "183.106.215.208"
-    port: 1080
