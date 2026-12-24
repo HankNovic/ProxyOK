@@ -1,4 +1,5 @@
-# 在重构
+# 在重构，当前README已经过时
+请自行到项目文件需要对应的源txt
 
 # ProxyClean
 [API 使用文档](docs/API.md)
