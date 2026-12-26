@@ -1,3 +1,2 @@
 protocol,entry_ip,port,entry_country,exit_country,check_ms,verified_at,valid_until
 socks5,183.106.215.208,1080,KR,KR,1292.1689481008798,2026-12-26T17:36:49Z,2026-12-26T18:36:49Z
-socks5,89.239.8.172,1080,CZ,CZ,5683.126760995947,2026-12-26T17:03:27Z,2026-12-26T18:03:27Z
