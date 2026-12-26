@@ -11,7 +11,11 @@ proxies:
     type: socks5
     server: "82.152.132.17"
     port: 40000
-  - name: "socks5-57.128.231.218-1007"
+  - name: "socks5-70.39.200.115-1080"
+    type: socks5
+    server: "70.39.200.115"
+    port: 1080
+  - name: "socks5-57.128.231.218-1009"
     type: socks5
     server: "57.128.231.218"
-    port: 1007
+    port: 1009
