@@ -3,3 +3,7 @@ proxies:
     type: socks5
     server: "176.117.107.110"
     port: 7777
+  - name: "socks5-186.249.185.41-1080"
+    type: socks5
+    server: "186.249.185.41"
+    port: 1080
