@@ -3,7 +3,3 @@ proxies:
     type: socks5
     server: "183.106.215.208"
     port: 1080
-  - name: "socks5-89.239.8.172-1080"
-    type: socks5
-    server: "89.239.8.172"
-    port: 1080
