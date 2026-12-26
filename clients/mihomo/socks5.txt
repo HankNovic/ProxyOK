@@ -15,7 +15,3 @@ proxies:
     type: socks5
     server: "57.128.231.218"
     port: 1007
-  - name: "socks5-43.231.114.52-1080"
-    type: socks5
-    server: "43.231.114.52"
-    port: 1080
