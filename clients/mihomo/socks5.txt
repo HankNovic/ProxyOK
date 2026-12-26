@@ -1,1 +1,5 @@
 proxies:
+  - name: "socks5-176.117.107.110-7777"
+    type: socks5
+    server: "176.117.107.110"
+    port: 7777
