@@ -1,9 +1,9 @@
 proxies:
-  - name: "socks5-103.116.245.215-40000"
-    type: socks5
-    server: "103.116.245.215"
-    port: 40000
   - name: "socks5-202.160.174.83-1080"
     type: socks5
     server: "202.160.174.83"
     port: 1080
+  - name: "socks5-103.116.245.215-40000"
+    type: socks5
+    server: "103.116.245.215"
+    port: 40000
