@@ -15,7 +15,3 @@ proxies:
     type: socks5
     server: "45.61.188.134"
     port: 44499
-  - name: "socks5-167.99.3.26-6789"
-    type: socks5
-    server: "167.99.3.26"
-    port: 6789
