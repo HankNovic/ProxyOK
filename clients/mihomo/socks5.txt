@@ -31,7 +31,3 @@ proxies:
     type: socks5
     server: "162.14.159.28"
     port: 1080
-  - name: "socks5-15.235.94.234-10844"
-    type: socks5
-    server: "15.235.94.234"
-    port: 10844
