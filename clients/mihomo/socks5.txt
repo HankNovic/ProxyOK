@@ -3,7 +3,3 @@ proxies:
     type: socks5
     server: "91.107.179.68"
     port: 10809
-  - name: "socks5-45.61.188.134-44499"
-    type: socks5
-    server: "45.61.188.134"
-    port: 44499
