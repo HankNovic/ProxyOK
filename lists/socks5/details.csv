@@ -1,2 +1,1 @@
 protocol,entry_ip,port,entry_country,exit_country,check_ms,verified_at,valid_until
-socks5,162.14.159.28,1080,CN,US,3763.8373719528317,2027-01-01T15:37:10Z,2027-01-01T16:37:10Z
